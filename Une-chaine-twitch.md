@@ -1,0 +1,1 @@
+Salut, @everyone j'ai ouvert un twitch avec un ami qui s’appelle François et Charles, dessus on stream du fortnite, du gmod, du dayZ, du scum, du gta 5, du créative destruction et encore pleins d'autres. On est jeunes, matures et on souhaiterai agrandir notre communauté alors allez check ;-)
